@@ -1,4 +1,80 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Krishneal 👋</h1>
+
+<p align="center">
+  <em>Machine Learning & Deep Learning practitioner, currently exploring the intersection of Computer Vision and Medical Sciences.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Applied%20To-Medical%20Imaging-2CA58D?style=flat-square" />
+  <img src="https://img.shields.io/badge/Stack-PyTorch%20%7C%20Scikit--learn-EE4C2C?style=flat-square" />
+</p>
+
+---
+
+### About Me
+
+I work at the intersection of **deep learning and computer vision**, with a growing focus on **applications in medical imaging and diagnostics**. My work spans classification, generative modeling, and detection tasks — usually built from the ground up to understand architecture-level trade-offs rather than relying on off-the-shelf pipelines.
+
+Alongside modeling, I spend a lot of time on **feature engineering** and classical ML, and I'm currently expanding into **MLOps and full-stack infrastructure** to take projects from notebooks to deployable systems.
+
+---
+
+### What I'm Working On
+
+- **RSNA Knee Abnormality Detection** — actively competing, working on detection/classification pipelines for musculoskeletal imaging.
+- **Planetary Transit Detection using Light Curves** — Working on MAST un-labelled data to detect transits and regress astrophysical context
+- **Network Intrusion Detection** — unsupervised learning on the KDD-NSL dataset, with plans to scale to ISCX.
+
+---
+### What I've Done
+- **Thoracic Chest X-Ray Classification** — multiclass classification under extreme class imbalance, exploring sampling strategies and loss re-weighting.
+- **Leaf Disease Super-Resolution** — comparative study of GAN architectures for image super-resolution in agricultural imaging.
+- **Smart MCQ Solver** — a hyper-niche NLI-style reasoning task over a synonymic physics + philosophy dataset, closer to natural language inference than standard NLP.
+- **Classical ML Projects** — price prediction, mycology classification, and heavy machinery valuation, with heavy emphasis on feature engineering using Scikit-learn.
+
+---
+
+### Tech I Use
+
+**Modeling & Data**
+<br>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+
+**Currently Learning**
+<br>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" height="165" />
+</p>
+
+---
+
+### Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+</p>
 
 <!--
 **KD-git-code/KD-git-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
