@@ -1,14 +1,4 @@
-<h3 align="center">Hi, I'm Krishneal 👋</h3>
-
-<p align="center">
-  <em>Machine Learning & Deep Learning practitioner, currently exploring the intersection of Computer Vision and Medical Sciences.</em>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-0A66C2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Applied%20To-Medical%20Imaging-2CA58D?style=flat-square" />
-  <img src="https://img.shields.io/badge/Stack-PyTorch%20%7C%20Scikit--learn-EE4C2C?style=flat-square" />
-</p>
+<p align="center"> <img src="./assets/banner.png" alt="Banner" width="100%" /> </p> <h1 align="center">Hi, I'm Krishneal 👋</h1> <p align="center"> <em>Machine Learning & Deep Learning practitioner, currently exploring the intersection of Computer Vision and Medical Sciences.</em> </p> <p align="center"> <img src="https://img.shields.io/badge/Focus-Computer%20Vision-0A66C2?style=flat-square" /> <img src="https://img.shields.io/badge/Applied%20To-Medical%20Imaging-2CA58D?style=flat-square" /> <img src="https://img.shields.io/badge/Stack-PyTorch%20%7C%20Scikit--learn-EE4C2C?style=flat-square" /> </p>
 
 ---
 
@@ -57,15 +47,6 @@ Alongside modeling, I spend a lot of time on **feature engineering** and classic
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KD-git-code&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KD-git-code&layout=compact&hide_border=true" height="165" />
-</p>
 
 ---
 
