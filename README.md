@@ -14,7 +14,7 @@
 
 ### About Me
 
-I work at the intersection of **deep learning and computer vision**, with a growing focus on **applications in medical imaging and diagnostics**. My work spans classification, generative modeling, and detection tasks — usually built from the ground up to understand architecture-level trade-offs rather than relying on off-the-shelf pipelines.
+I work at the intersection of **deep learning and computer vision**, with a growing focus on **applications in medical imaging and diagnostics**. My work spans classification, generative modeling, and detection tasks, usually built from the ground up to understand architecture-level trade-offs rather than relying on off-the-shelf pipelines.
 
 Alongside modeling, I spend a lot of time on **feature engineering** and classical ML, and I'm currently expanding into **MLOps and full-stack infrastructure** to take projects from notebooks to deployable systems.
 
