@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Krishneal 👋</h1>
+<h3 align="center">Hi, I'm Krishneal 👋</h3>
 
 <p align="center">
   <em>Machine Learning & Deep Learning practitioner, currently exploring the intersection of Computer Vision and Medical Sciences.</em>
