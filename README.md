@@ -1,5 +1,18 @@
 <p align="center"> <img src="./assets/banner.png" alt="Banner" width="100%" /> </p> <h1 align="center">Hi, I'm Krishneal 👋</h1> <p align="center"> <em>Machine Learning & Deep Learning practitioner, currently exploring the intersection of Computer Vision and Medical Sciences.</em> </p> <p align="center"> <img src="https://img.shields.io/badge/Focus-Computer%20Vision-0A66C2?style=flat-square" /> <img src="https://img.shields.io/badge/Applied%20To-Medical%20Imaging-2CA58D?style=flat-square" /> <img src="https://img.shields.io/badge/Stack-PyTorch%20%7C%20Scikit--learn-EE4C2C?style=flat-square" /> </p>
 
+<br />
+
+<div align="center">
+  <a href="https://kd-observatory.vercel.app">
+    <img src="https://img.shields.io/badge/ENTER_THE_DIGITAL_OBSERVATORY-%E2%97%8E_kd--observatory.vercel.app_%E2%86%97-18181B?style=for-the-badge&labelColor=09090B&color=1E293B" alt="Enter the Digital Observatory — kd-observatory.vercel.app" />
+  </a>
+</div>
+
+<p align="center">
+  <code>┌── [ LIVE PORTFOLIO // KINETIC 3D-TO-ASCII OBSERVATORY ] ──┐</code><br />
+  <sub>Interactive 3D ASCII simulations · ML &amp; Scientific Computing case studies · Live repository archive → <a href="https://kd-observatory.vercel.app"><strong>kd-observatory.vercel.app</strong></a></sub>
+</p>
+
 ---
 
 ### About Me
@@ -53,6 +66,7 @@ Alongside modeling, I spend a lot of time on **feature engineering** and classic
 ### Connect
 
 <p align="center">
+  <a href="https://kd-observatory.vercel.app"><img src="https://img.shields.io/badge/Observatory_Portfolio-18181B?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://linkedin.com/in/krishneal-dutta-13362a401/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:krishnealdutta20@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
