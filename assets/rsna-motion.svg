@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 320" width="580" height="320" role="img" aria-label="RSNA 2026 Knee Abnormality Detection">
+  <defs>
+    <pattern id="rsnaGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(250,250,250,0.032)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+    <style>
+      .scan-bar { animation: scanY 3.6s ease-in-out infinite; }
+      .nn-pulse { stroke-dasharray: 4 5; animation: dashFlow 2.2s linear infinite; }
+      @keyframes scanY { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(72px); } }
+      @keyframes dashFlow { to { stroke-dashoffset: -18; } }
+    </style>
+  <rect width="580" height="320" rx="6" fill="#111114"/>
+  <rect width="580" height="320" rx="6" fill="url(#rsnaGrid)"/>
+  <rect x="0.75" y="0.75" width="578.5" height="318.5" rx="5.5" fill="none" stroke="rgba(250,250,250,0.11)" stroke-width="1.5"/>
+
+  <text x="28" y="34" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.8">01 // ACTIVE</text>
+  <text x="552" y="34" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6">ENSEMBLING &amp; CALIBRATION</text>
+
+  <!-- MRI Dot Matrix -->
+  <g transform="translate(36, 78)">
+    <rect x="0" y="0" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="13" y="0" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="26" y="0" width="10" height="10" rx="1" fill="#27272A"/><rect x="39" y="0" width="10" height="10" rx="1" fill="#27272A"/><rect x="52" y="0" width="10" height="10" rx="1" fill="#64748B"/><rect x="65" y="0" width="10" height="10" rx="1" fill="#64748B"/><rect x="78" y="0" width="10" height="10" rx="1" fill="#27272A"/><rect x="91" y="0" width="10" height="10" rx="1" fill="#27272A"/><rect x="104" y="0" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="117" y="0" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="0" y="13" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="13" y="13" width="10" height="10" rx="1" fill="#27272A"/><rect x="26" y="13" width="10" height="10" rx="1" fill="#27272A"/><rect x="39" y="13" width="10" height="10" rx="1" fill="#64748B"/><rect x="52" y="13" width="10" height="10" rx="1" fill="#64748B"/><rect x="65" y="13" width="10" height="10" rx="1" fill="#64748B"/><rect x="78" y="13" width="10" height="10" rx="1" fill="#64748B"/><rect x="91" y="13" width="10" height="10" rx="1" fill="#27272A"/><rect x="104" y="13" width="10" height="10" rx="1" fill="#27272A"/><rect x="117" y="13" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="0" y="26" width="10" height="10" rx="1" fill="#27272A"/><rect x="13" y="26" width="10" height="10" rx="1" fill="#27272A"/><rect x="26" y="26" width="10" height="10" rx="1" fill="#64748B"/><rect x="39" y="26" width="10" height="10" rx="1" fill="#64748B"/><rect x="52" y="26" width="10" height="10" rx="1" fill="#FAFAFA"/><rect x="65" y="26" width="10" height="10" rx="1" fill="#FAFAFA"/><rect x="78" y="26" width="10" height="10" rx="1" fill="#64748B"/><rect x="91" y="26" width="10" height="10" rx="1" fill="#64748B"/><rect x="104" y="26" width="10" height="10" rx="1" fill="#27272A"/><rect x="117" y="26" width="10" height="10" rx="1" fill="#27272A"/><rect x="0" y="39" width="10" height="10" rx="1" fill="#27272A"/><rect x="13" y="39" width="10" height="10" rx="1" fill="#27272A"/><rect x="26" y="39" width="10" height="10" rx="1" fill="#64748B"/><rect x="39" y="39" width="10" height="10" rx="1" fill="#FAFAFA"/><rect x="52" y="39" width="10" height="10" rx="1" fill="#FAFAFA"/><rect x="65" y="39" width="10" height="10" rx="1" fill="#FAFAFA"/><rect x="78" y="39" width="10" height="10" rx="1" fill="#64748B"/><rect x="91" y="39" width="10" height="10" rx="1" fill="#64748B"/><rect x="104" y="39" width="10" height="10" rx="1" fill="#27272A"/><rect x="117" y="39" width="10" height="10" rx="1" fill="#27272A"/><rect x="0" y="52" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="13" y="52" width="10" height="10" rx="1" fill="#27272A"/><rect x="26" y="52" width="10" height="10" rx="1" fill="#64748B"/><rect x="39" y="52" width="10" height="10" rx="1" fill="#64748B"/><rect x="52" y="52" width="10" height="10" rx="1" fill="#FAFAFA"/><rect x="65" y="52" width="10" height="10" rx="1" fill="#64748B"/><rect x="78" y="52" width="10" height="10" rx="1" fill="#64748B"/><rect x="91" y="52" width="10" height="10" rx="1" fill="#27272A"/><rect x="104" y="52" width="10" height="10" rx="1" fill="#27272A"/><rect x="117" y="52" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="0" y="65" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="13" y="65" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="26" y="65" width="10" height="10" rx="1" fill="#27272A"/><rect x="39" y="65" width="10" height="10" rx="1" fill="#27272A"/><rect x="52" y="65" width="10" height="10" rx="1" fill="#64748B"/><rect x="65" y="65" width="10" height="10" rx="1" fill="#64748B"/><rect x="78" y="65" width="10" height="10" rx="1" fill="#27272A"/><rect x="91" y="65" width="10" height="10" rx="1" fill="#27272A"/><rect x="104" y="65" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/><rect x="117" y="65" width="10" height="10" rx="1" fill="rgba(255,255,255,0.04)"/>
+    <line x1="-4" y1="4" x2="132" y2="4" stroke="#60A5FA" stroke-width="1.4" class="scan-bar"/>
+    <text x="0" y="96" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">180mm + 110mm ROI</text>
+  </g>
+
+  <!-- Mini Neural Thread -->
+  <g stroke="rgba(161,161,170,0.28)" stroke-width="1">
+    <line x1="184" y1="96" x2="256" y2="88" class="nn-pulse"/>
+    <line x1="184" y1="118" x2="256" y2="118" stroke="#60A5FA" class="nn-pulse"/>
+    <line x1="184" y1="140" x2="256" y2="148" class="nn-pulse"/>
+    <line x1="256" y1="88" x2="328" y2="104" class="nn-pulse"/>
+    <line x1="256" y1="118" x2="328" y2="118" stroke="#60A5FA" class="nn-pulse"/>
+    <line x1="256" y1="148" x2="328" y2="136" class="nn-pulse"/>
+  </g>
+  <circle cx="256" cy="88" r="3.5" fill="#18181B" stroke="#A1A1AA"/>
+  <circle cx="256" cy="118" r="4" fill="#60A5FA"/>
+  <circle cx="256" cy="148" r="3.5" fill="#18181B" stroke="#A1A1AA"/>
+
+  <!-- Calibrated OOF Probability Bars -->
+  <g transform="translate(342, 78)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">
+    <text x="0" y="10" fill="#A1A1AA">ACL_TEAR</text>
+    <rect x="82" y="2" width="118" height="8" fill="rgba(255,255,255,0.06)"/>
+    <rect x="82" y="2" width="96" height="8" fill="#FAFAFA"/>
+
+    <text x="0" y="34" fill="#A1A1AA">MED_MEN</text>
+    <rect x="82" y="26" width="118" height="8" fill="rgba(255,255,255,0.06)"/>
+    <rect x="82" y="26" width="84" height="8" fill="#60A5FA"/>
+
+    <text x="0" y="58" fill="#A1A1AA">CARTILAGE</text>
+    <rect x="82" y="50" width="118" height="8" fill="rgba(255,255,255,0.06)"/>
+    <rect x="82" y="50" width="66" height="8" fill="#64748B"/>
+
+    <text x="0" y="82" fill="#A1A1AA">EFFUSION</text>
+    <rect x="82" y="74" width="118" height="8" fill="rgba(255,255,255,0.06)"/>
+    <rect x="82" y="74" width="74" height="8" fill="#A1A1AA"/>
+
+    <text x="0" y="102" fill="#64748B" font-size="8.5">W&amp;B OOF ARTIFACTS · 12 FINDINGS</text>
+  </g>
+
+  <text x="28" y="266" fill="#FAFAFA" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.6">RSNA 2026 Knee MRI</text>
+  <text x="28" y="290" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4">PYTORCH · DUAL-SCALE CNN/VIT · OOF ENSEMBLE · CALIBRATION</text>
+  <text x="552" y="270" text-anchor="end" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">↗</text>
+</svg>

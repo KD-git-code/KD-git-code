@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="Advanced NIDS — Live telemetry, neural detection, and active defense harness">
+  <defs>
+    <pattern id="nidsGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(250,250,250,0.032)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <rect width="1200" height="290" rx="6" fill="#111114"/>
+  <rect width="1200" height="290" rx="6" fill="url(#nidsGrid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="5.5" fill="none" stroke="rgba(250,250,250,0.11)" stroke-width="1.5"/>
+
+  <!-- Top meta -->
+  <text x="40" y="38" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">00 // ACTIVE FLAGSHIP</text>
+  <text x="1160" y="38" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">TELEMETRY → DETECTION → RESPONSE HARNESS</text>
+
+  <!-- Stage 1: 4 NetFlow v3 Datasets -->
+  
+    <rect x="44" y="62" width="184" height="24" rx="2" fill="#18181B" stroke="rgba(250,250,250,0.11)"/>
+    <text x="58" y="78" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">NF-UNSW-NB15-v3</text>
+    <path d="M 228 74 C 310 74, 320 128, 396 128" fill="none" stroke="rgba(161,161,170,0.35)" stroke-width="1.2" class="flow-line"/>
+  
+    <rect x="44" y="96" width="184" height="24" rx="2" fill="#18181B" stroke="rgba(250,250,250,0.11)"/>
+    <text x="58" y="112" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">NF-ToN-IoT-v3</text>
+    <path d="M 228 108 C 310 108, 320 128, 396 128" fill="none" stroke="#60A5FA" stroke-width="1.2" class="flow-line"/>
+  
+    <rect x="44" y="130" width="184" height="24" rx="2" fill="#18181B" stroke="rgba(250,250,250,0.11)"/>
+    <text x="58" y="146" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">NF-BoT-IoT-v3</text>
+    <path d="M 228 142 C 310 142, 320 128, 396 128" fill="none" stroke="rgba(161,161,170,0.35)" stroke-width="1.2" class="flow-line"/>
+  
+    <rect x="44" y="164" width="184" height="24" rx="2" fill="#18181B" stroke="rgba(250,250,250,0.11)"/>
+    <text x="58" y="180" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">NF-CSE-CIC-2018</text>
+    <path d="M 228 176 C 310 176, 320 128, 396 128" fill="none" stroke="rgba(161,161,170,0.35)" stroke-width="1.2" class="flow-line"/>
+  
+
+  <!-- Stage 2: Neural + Unsupervised Detection Core -->
+  <rect x="396" y="74" width="270" height="108" rx="3" fill="#18181B" stroke="rgba(250,250,250,0.22)"/>
+  <text x="414" y="98" fill="#60A5FA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.8">DETECTION ENGINE</text>
+  <text x="414" y="122" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">NEURAL + UNSUPERVISED</text>
+  <text x="414" y="144" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">CROSS-DATASET GENERALIZATION</text>
+  <text x="414" y="164" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">LIVE STREAM // ANOMALY SCORING</text>
+
+  <!-- Link to Stage 3 -->
+  <line x1="666" y1="128" x2="778" y2="128" stroke="#60A5FA" stroke-width="1.4" class="flow-line"/>
+  <circle cx="722" cy="128" r="3.5" fill="#FAFAFA" class="pulse-node"/>
+
+  <!-- Stage 3: Active Safety-Shielded Response Harness -->
+  <rect x="778" y="64" width="378" height="128" rx="3" fill="#18181B" stroke="#60A5FA" stroke-opacity="0.5" class="shield-ring"/>
+  <circle cx="798" cy="88" r="3.5" fill="#60A5FA" class="pulse-node"/>
+  <text x="812" y="92" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6">ACTIVE RESPONSE HARNESS</text>
+  <text x="798" y="118" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">[01] LIVE ATTACK-DENSE LAB TELEMETRY</text>
+  <text x="798" y="140" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">[02] DECOUPLED SAFETY-SHIELDED POLICY</text>
+  <text x="798" y="162" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">[03] STATUS :: CONTAINMENT ACTIVE</text>
+
+  <!-- Footer title & stack -->
+  <text x="40" y="246" fill="#FAFAFA" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.8">Advanced NIDS</text>
+  <text x="40" y="268" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">PYTHON · PYTORCH · NETFLOW V3 (4 DATASETS) · LIVE TELEMETRY · ACTIVE DEFENSE HARNESS</text>
+  <text x="1160" y="252" text-anchor="end" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18">↗</text>
+</svg>

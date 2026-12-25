@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Transmission — krishnealdutta20@gmail.com">
+  <defs>
+    <pattern id="footGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(250,250,250,0.032)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+    <style>
+      .wave-drift { stroke-dasharray: 8 6; animation: waveShift 3.5s linear infinite; }
+      @keyframes waveShift { to { stroke-dashoffset: -28; } }
+    </style>
+  <rect width="1200" height="120" rx="6" fill="#111114"/>
+  <rect width="1200" height="120" rx="6" fill="url(#footGrid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="5.5" fill="none" stroke="rgba(250,250,250,0.11)" stroke-width="1.5"/>
+
+  <circle cx="44" cy="46" r="3.5" fill="#60A5FA"/>
+  <text x="58" y="50" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2">TRANSMISSION // 1420.4 MHz</text>
+  <text x="44" y="84" fill="#FAFAFA" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Open to research collaborations &amp; technical builds.</text>
+
+  <!-- Subtle carrier wave -->
+  <path d="M 550 60 Q 590 34 630 60 T 710 60 T 790 60 T 870 60" fill="none" stroke="rgba(250,250,250,0.45)" stroke-width="1.3" class="wave-drift"/>
+
+  <text x="1156" y="52" text-anchor="end" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">krishnealdutta20@gmail.com  ↗</text>
+  <text x="1156" y="76" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">kd-observatory.vercel.app</text>
+</svg>

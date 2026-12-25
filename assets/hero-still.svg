@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Krishneal Dutta — Explore. Build. Discover.">
+  <defs>
+    
+    <pattern id="heroGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(250,250,250,0.032)" stroke-width="1"/>
+    </pattern>
+  
+    <radialGradient id="heroVig" cx="76%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1E2028" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#111114" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="1200" height="340" rx="6" fill="#111114"/>
+  <rect width="1200" height="340" rx="6" fill="url(#heroGrid)"/>
+  <rect width="1200" height="340" rx="6" fill="url(#heroVig)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="5.5" fill="none" stroke="rgba(250,250,250,0.11)" stroke-width="1.5"/>
+
+  <!-- Top telemetry header -->
+  <g class="reveal-1">
+    <circle cx="54" cy="46" r="3.5" fill="#60A5FA"/>
+    <text x="68" y="50" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2.4">KD // OBSERVATORY</text>
+    <text x="1146" y="50" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2">ORBITAL_STATE // LIVE</text>
+  </g>
+
+  <!-- Left Copy: ONLY 3-word tagline + Full Name + Observatory CTA -->
+  <g class="reveal-2">
+    <text x="54" y="138" fill="#FAFAFA" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="600" letter-spacing="-1.4">Explore. Build. Discover.</text>
+    <line x1="54" y1="162" x2="112" y2="162" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.7"/>
+    <text x="54" y="206" fill="#A1A1AA" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="400" letter-spacing="-0.3">Krishneal Dutta</text>
+  </g>
+
+  <!-- CTA Pill -->
+  <g class="reveal-3">
+    <rect x="54" y="246" width="332" height="40" rx="2" fill="#18181B" stroke="rgba(250,250,250,0.22)" stroke-width="1"/>
+    <text x="74" y="270" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">ENTER OBSERVATORY  ↗</text>
+    <text x="242" y="270" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">kd-observatory.vercel.app</text>
+  </g>
+
+  <!-- Tiny softly flickering background stars -->
+  <g>
+    <text x="680" y="48" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:0s">·</text>
+    <text x="742" y="82" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:1.4s">.</text>
+    <text x="812" y="38" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:2.6s">+</text>
+    <text x="1068" y="56" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:0.8s">·</text>
+    <text x="1124" y="96" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:3.1s">.</text>
+    <text x="1148" y="212" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:1.9s">+</text>
+    <text x="712" y="268" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:2.2s">.</text>
+    <text x="790" y="294" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:0.5s">·</text>
+    <text x="1044" y="286" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:2.9s">·</text>
+    <text x="1106" y="260" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:1.1s">.</text>
+    <text x="960" y="44" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:3.7s">.</text>
+    <text x="860" y="298" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.45" class="star-twinkle" style="animation-delay:0.3s">+</text>
+  </g>
+
+  <!-- Right Side: ASCII Planet & Tilted Orbital Rings -->
+  <g class="planet-enter">
+    <g class="planet-bob">
+      <!-- Back orbital ring -->
+      <ellipse cx="928" cy="176" rx="188" ry="44" transform="rotate(-18 928 176)" fill="none" stroke="rgba(148,163,184,0.26)" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <ellipse cx="928" cy="176" rx="154" ry="34" transform="rotate(-18 928 176)" fill="none" stroke="rgba(96,165,250,0.28)" stroke-width="1"/>
+
+      <!-- ASCII Planet Body -->
+      <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" xml:space="preserve">
+        <text x="836" y="104" fill="#FAFAFA" opacity="0.9">        .:-=+*%#=.        </text>
+        <text x="836" y="117.5" fill="#FAFAFA" opacity="0.9">     .:-=+*#%@@@@%+:      </text>
+        <text x="836" y="131" fill="#FAFAFA" opacity="0.9">   .:-=+*#%@@@@@@@@@#:    </text>
+        <text x="836" y="144.5" fill="#FAFAFA" opacity="0.9">  .-=+*#%@@@@@@%%@@@@@+   </text>
+        <text x="836" y="158" fill="#D4D4D8" opacity="0.9">  -=+*#%@@@@%#*++*%@@@@=  </text>
+        <text x="836" y="171.5" fill="#D4D4D8" opacity="0.9">  =+*#%@@@@#*+===+*#@@@#  </text>
+        <text x="836" y="185" fill="#D4D4D8" opacity="0.9">  =*#%@@@@%*+==--=+*%@@%  </text>
+        <text x="836" y="198.5" fill="#D4D4D8" opacity="0.9">  .*#%@@@@@#+==--=+#@@@=  </text>
+        <text x="836" y="212" fill="#94A3B8" opacity="0.9">   :+%@@@@@@#*+++*#@@@+   </text>
+        <text x="836" y="225.5" fill="#94A3B8" opacity="0.72">    .-#%@@@@@@@@@@@@#:    </text>
+        <text x="836" y="239" fill="#94A3B8" opacity="0.72">      .:=*#%%@@%%*=-      </text>
+        <text x="836" y="252.5" fill="#94A3B8" opacity="0.72">          ..::::..        </text>
+      </g>
+
+      <!-- Front orbital arc highlight + tiny moon -->
+      <path d="M 750 232 A 188 44 -18 0 0 1106 120" fill="none" stroke="rgba(250,250,250,0.42)" stroke-width="1.1" stroke-dasharray="5 3"/>
+      <circle cx="1076" cy="130" r="4" fill="#FAFAFA"/>
+      <circle cx="776" cy="224" r="2.5" fill="#60A5FA"/>
+    </g>
+  </g>
+</svg>
