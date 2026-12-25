@@ -1,39 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 320" width="580" height="320" role="img" aria-label="TaskDash — Local-first .NET 8 WPF Task Manager">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" width="520" height="460" role="img" aria-label="TaskDash">
   <defs>
     <pattern id="tdGrid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(250,250,250,0.032)" stroke-width="1"/>
     </pattern>
   </defs>
   
-  <rect width="580" height="320" rx="6" fill="#111114"/>
-  <rect width="580" height="320" rx="6" fill="url(#tdGrid)"/>
-  <rect x="0.75" y="0.75" width="578.5" height="318.5" rx="5.5" fill="none" stroke="rgba(250,250,250,0.11)" stroke-width="1.5"/>
+  <rect width="520" height="460" rx="6" fill="#111114"/>
+  <rect width="520" height="460" rx="6" fill="url(#tdGrid)"/>
+  <rect x="0.75" y="0.75" width="518.5" height="458.5" rx="5.5" fill="none" stroke="rgba(250,250,250,0.12)" stroke-width="1.5"/>
 
-  <text x="28" y="34" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.8">04 // SHIPPED v1.1.0</text>
-  <text x="552" y="34" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6">CAPTURE → SQLCIPHER</text>
+  <text x="30" y="38" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">04 // SHIPPED v1.1.0</text>
+  <text x="490" y="38" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">CAPTURE → SQLCIPHER</text>
 
-  <!-- Quick-add command bar -->
-  <g transform="translate(36, 70)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    <rect x="0" y="0" width="508" height="32" rx="2" fill="#18181B" stroke="rgba(250,250,250,0.2)"/>
-    <text x="14" y="20" fill="#A1A1AA" font-size="11">&gt; quick-add <tspan fill="#FAFAFA">calibrate fold-5 ensemble</tspan></text>
-    <rect x="278" y="10" width="6" height="12" fill="#60A5FA" class="caret"/>
-    <text x="494" y="20" text-anchor="end" fill="#64748B" font-size="9.5">WIN+CTRL++</text>
+  <!-- Centered Desktop Window Frame -->
+  <g transform="translate(48, 86)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <rect x="0" y="0" width="424" height="232" rx="3" fill="#18181B" stroke="rgba(250,250,250,0.12)"/>
+    <!-- Window Chrome Bar -->
+    <line x1="0" y1="28" x2="424" y2="28" stroke="rgba(250,250,250,0.12)"/>
+    <circle cx="16" cy="14" r="3" fill="#64748B"/>
+    <circle cx="28" cy="14" r="3" fill="#64748B"/>
+    <text x="410" y="18" text-anchor="end" fill="#64748B" font-size="9">WIN+CTRL++ · LOCAL VAULT</text>
 
-    <!-- Task rows -->
-    <rect x="0" y="44" width="508" height="26" rx="2" fill="rgba(250,250,250,0.04)" stroke="rgba(250,250,250,0.11)"/>
-    <text x="14" y="61" fill="#FAFAFA" font-size="10">▸ encrypt local vault · sqlite + sqlcipher</text>
-    <text x="494" y="61" text-anchor="end" fill="#60A5FA" font-size="10">100%</text>
+    <!-- Quick-Add Bar -->
+    <rect x="18" y="44" width="388" height="32" rx="2" fill="#111114" stroke="rgba(250,250,250,0.2)"/>
+    <text x="30" y="64" fill="#A1A1AA" font-size="10.5">&gt; add <tspan fill="#FAFAFA">calibrate rsna fold-5</tspan></text>
+    <rect x="220" y="54" width="6" height="12" fill="#60A5FA" class="caret"/>
 
-    <rect x="0" y="78" width="508" height="26" rx="2" fill="transparent" stroke="rgba(250,250,250,0.06)"/>
-    <text x="14" y="95" fill="#A1A1AA" font-size="10">· split-view inline checklists + skia charts</text>
-    <text x="494" y="95" text-anchor="end" fill="#64748B" font-size="10">84%</text>
+    <!-- Checklist & Progress Gauges -->
+    <g transform="translate(18, 94)" font-size="10">
+      <text x="0" y="12" fill="#FAFAFA">▸ SQLCipher AES-256 Vault</text>
+      <text x="388" y="12" text-anchor="end" fill="#60A5FA">LOCKED</text>
+      <rect x="0" y="20" width="388" height="5" fill="rgba(255,255,255,0.06)"/>
+      <rect x="0" y="20" width="388" height="5" fill="#60A5FA" opacity="0.75"/>
 
-    <rect x="0" y="112" width="508" height="26" rx="2" fill="transparent" stroke="rgba(250,250,250,0.06)"/>
-    <text x="14" y="129" fill="#A1A1AA" font-size="10">· offline-first .NET 8 desktop persistence</text>
-    <text x="494" y="129" text-anchor="end" fill="#64748B" font-size="10">92%</text>
+      <text x="0" y="52" fill="#A1A1AA">· Split-View Inline Checklists</text>
+      <text x="388" y="52" text-anchor="end" fill="#64748B">84%</text>
+      <rect x="0" y="60" width="388" height="5" fill="rgba(255,255,255,0.06)"/>
+      <rect x="0" y="60" width="326" height="5" fill="#FAFAFA" opacity="0.7"/>
+
+      <text x="0" y="92" fill="#A1A1AA">· Skia Hardware-Accelerated UI</text>
+      <text x="388" y="92" text-anchor="end" fill="#64748B">92%</text>
+      <rect x="0" y="100" width="388" height="5" fill="rgba(255,255,255,0.06)"/>
+      <rect x="0" y="100" width="356" height="5" fill="#64748B"/>
+    </g>
   </g>
 
-  <text x="28" y="266" fill="#FAFAFA" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.6">TaskDash</text>
-  <text x="28" y="290" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4">C# · .NET 8 · WPF · SQLITE + SQLCIPHER · SKIA</text>
-  <text x="552" y="270" text-anchor="end" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">↗</text>
+  <text x="30" y="394" fill="#FAFAFA" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.7">TaskDash</text>
+  <text x="30" y="422" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">C# · .NET 8 · WPF · SQLITE + SQLCIPHER</text>
+  <text x="490" y="398" text-anchor="end" fill="#A1A1AA" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18">↗</text>
 </svg>
